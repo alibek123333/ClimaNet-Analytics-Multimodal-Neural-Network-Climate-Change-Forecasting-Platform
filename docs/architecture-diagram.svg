@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="780" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Header -->
+  <rect x="30" y="24" width="1140" height="68" rx="12" fill="url(#accentGrad)" opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="600" y="54" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700">
+    ClimaNet Analytics — Modular Frontend System Architecture
+  </text>
+  <text x="600" y="78" text-anchor="middle" fill="#94a3b8" font-size="13">
+    Feature-Based React Architecture · Container / Presenter Pattern · Redux Toolkit + Listener Middleware · Context API · Multimodal Climate REST Layer
+  </text>
+
+  <!-- Layer 1: App Shell & Providers -->
+  <rect x="30" y="112" width="1140" height="86" rx="12" fill="#17233c" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="52" y="138" fill="#38bdf8" font-size="13" font-weight="700" letter-spacing="0.8">
+    1. APPLICATION SHELL &amp; CROSS-CUTTING PROVIDERS (src/app/ + src/shared/context/)
+  </text>
+  <rect x="52" y="150" width="245" height="36" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="174" y="173" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">App Shell (Sidebar, Topbar, Router)</text>
+
+  <rect x="315" y="150" width="205" height="36" rx="7" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.4"/>
+  <text x="417" y="173" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">ThemeContext (Dark / Light)</text>
+
+  <rect x="538" y="150" width="200" height="36" rx="7" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.4"/>
+  <text x="638" y="173" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">I18nContext (EN / RU)</text>
+
+  <rect x="756" y="150" width="215" height="36" rx="7" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.45"/>
+  <text x="863" y="173" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="600">ApiConfigContext (Fault Lab)</text>
+
+  <rect x="989" y="150" width="160" height="36" rx="7" fill="#0f172a" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="1069" y="173" text-anchor="middle" fill="#a7f3d0" font-size="12" font-weight="600">Redux Provider</text>
+
+  <!-- Layer 2: Independent Feature Modules -->
+  <rect x="30" y="218" width="1140" height="232" rx="12" fill="#131e35" stroke="#64748b" stroke-opacity="0.35"/>
+  <text x="52" y="244" fill="#e2e8f0" font-size="13" font-weight="700" letter-spacing="0.8">
+    2. INDEPENDENT FEATURE MODULES — CONTAINER / PRESENTER PATTERN (src/features/)
+  </text>
+
+  <!-- Feature 1: Auth -->
+  <rect x="50" y="260" width="176" height="172" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="138" y="282" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700">auth/</text>
+  <rect x="64" y="294" width="148" height="32" rx="6" fill="#1e293b"/>
+  <text x="138" y="314" text-anchor="middle" fill="#f1f5f9" font-size="11">AuthContainer</text>
+  <rect x="64" y="334" width="148" height="32" rx="6" fill="#172554"/>
+  <text x="138" y="354" text-anchor="middle" fill="#bfdbfe" font-size="11">Login / Profile Presenter</text>
+  <rect x="64" y="374" width="148" height="44" rx="6" fill="#1e1b4b"/>
+  <text x="138" y="393" text-anchor="middle" fill="#c4b5fd" font-size="10.5">authSlice + authApi</text>
+  <text x="138" y="409" text-anchor="middle" fill="#94a3b8" font-size="9.5">Role &amp; Researcher Session</text>
+
+  <!-- Feature 2: Dashboard -->
+  <rect x="242" y="260" width="176" height="172" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="330" y="282" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700">dashboard/</text>
+  <rect x="256" y="294" width="148" height="32" rx="6" fill="#1e293b"/>
+  <text x="330" y="314" text-anchor="middle" fill="#f1f5f9" font-size="11">DashboardContainer</text>
+  <rect x="256" y="334" width="148" height="32" rx="6" fill="#172554"/>
+  <text x="330" y="354" text-anchor="middle" fill="#bfdbfe" font-size="11">DashboardPresenter</text>
+  <rect x="256" y="374" width="148" height="44" rx="6" fill="#1e1b4b"/>
+  <text x="330" y="393" text-anchor="middle" fill="#c4b5fd" font-size="10.5">dashboardSlice + Api</text>
+  <text x="330" y="409" text-anchor="middle" fill="#94a3b8" font-size="9.5">KPIs, Ablation, Ingestion</text>
+
+  <!-- Feature 3: Experiments -->
+  <rect x="434" y="260" width="176" height="172" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="522" y="282" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700">experiments/</text>
+  <rect x="448" y="294" width="148" height="32" rx="6" fill="#1e293b"/>
+  <text x="522" y="314" text-anchor="middle" fill="#f1f5f9" font-size="11">ExperimentsContainer</text>
+  <rect x="448" y="334" width="148" height="32" rx="6" fill="#172554"/>
+  <text x="522" y="354" text-anchor="middle" fill="#bfdbfe" font-size="11">Presenter + CreateModal</text>
+  <rect x="448" y="374" width="148" height="44" rx="6" fill="#1e1b4b"/>
+  <text x="522" y="393" text-anchor="middle" fill="#c4b5fd" font-size="10.5">experimentsSlice + Api</text>
+  <text x="522" y="409" text-anchor="middle" fill="#94a3b8" font-size="9.5">CRUD Neural Model Runs</text>
+
+  <!-- Feature 4: Forecasting -->
+  <rect x="626" y="260" width="176" height="172" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="714" y="282" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700">forecasting/</text>
+  <rect x="640" y="294" width="148" height="32" rx="6" fill="#1e293b"/>
+  <text x="714" y="314" text-anchor="middle" fill="#f1f5f9" font-size="11">ForecastingContainer</text>
+  <rect x="640" y="334" width="148" height="32" rx="6" fill="#172554"/>
+  <text x="714" y="354" text-anchor="middle" fill="#bfdbfe" font-size="11">ForecastingPresenter</text>
+  <rect x="640" y="374" width="148" height="44" rx="6" fill="#1e1b4b"/>
+  <text x="714" y="393" text-anchor="middle" fill="#c4b5fd" font-size="10.5">forecastingSlice + Api</text>
+  <text x="714" y="409" text-anchor="middle" fill="#94a3b8" font-size="9.5">SSP Charts, Attention, Grid</text>
+
+  <!-- Feature 5: Notifications -->
+  <rect x="818" y="260" width="176" height="172" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="906" y="282" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700">notifications/</text>
+  <rect x="832" y="294" width="148" height="32" rx="6" fill="#1e293b"/>
+  <text x="906" y="314" text-anchor="middle" fill="#f1f5f9" font-size="11">NotificationsContainer</text>
+  <rect x="832" y="334" width="148" height="32" rx="6" fill="#172554"/>
+  <text x="906" y="354" text-anchor="middle" fill="#bfdbfe" font-size="11">NotificationsPresenter</text>
+  <rect x="832" y="374" width="148" height="44" rx="6" fill="#1e1b4b"/>
+  <text x="906" y="393" text-anchor="middle" fill="#c4b5fd" font-size="10.5">notificationsSlice + Api</text>
+  <text x="906" y="409" text-anchor="middle" fill="#94a3b8" font-size="9.5">Anomaly &amp; Lifecycle Feed</text>
+
+  <!-- Feature 6: Settings -->
+  <rect x="1010" y="260" width="140" height="172" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="1080" y="282" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700">settings/</text>
+  <rect x="1022" y="294" width="116" height="32" rx="6" fill="#1e293b"/>
+  <text x="1080" y="314" text-anchor="middle" fill="#f1f5f9" font-size="11">SettingsContainer</text>
+  <rect x="1022" y="334" width="116" height="32" rx="6" fill="#172554"/>
+  <text x="1080" y="354" text-anchor="middle" fill="#bfdbfe" font-size="11">SettingsPresenter</text>
+  <rect x="1022" y="374" width="116" height="44" rx="6" fill="#1e1b4b"/>
+  <text x="1080" y="393" text-anchor="middle" fill="#c4b5fd" font-size="10.5">settingsSlice</text>
+  <text x="1080" y="409" text-anchor="middle" fill="#94a3b8" font-size="9.5">Units, Locale, Lab</text>
+
+  <!-- Layer 3: Global State Management & Shared Layer -->
+  <rect x="30" y="476" width="560" height="122" rx="12" fill="#1b1635" stroke="#a78bfa" stroke-opacity="0.55"/>
+  <text x="52" y="502" fill="#c4b5fd" font-size="13" font-weight="700" letter-spacing="0.6">
+    3A. GLOBAL STATE &amp; EVENT BUS (Redux Toolkit)
+  </text>
+  <rect x="52" y="516" width="248" height="66" rx="8" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.4"/>
+  <text x="176" y="540" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="600">configureStore (6 Feature Slices)</text>
+  <text x="176" y="560" text-anchor="middle" fill="#94a3b8" font-size="10.5">createAsyncThunk · idle/loading/succeeded/failed</text>
+  <text x="176" y="575" text-anchor="middle" fill="#94a3b8" font-size="10">Typed useAppSelector / useAppDispatch</text>
+
+  <rect x="316" y="516" width="254" height="66" rx="8" fill="#0f172a" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="443" y="540" text-anchor="middle" fill="#a7f3d0" font-size="12" font-weight="600">crossFeatureListener Middleware</text>
+  <text x="443" y="560" text-anchor="middle" fill="#94a3b8" font-size="10.5">Decoupled Cross-Module Reactive Bus</text>
+  <text x="443" y="575" text-anchor="middle" fill="#94a3b8" font-size="10">experiments / auth -&gt; notifications &amp; dashboard</text>
+
+  <rect x="610" y="476" width="560" height="122" rx="12" fill="#132530" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="632" y="502" fill="#6ee7b7" font-size="13" font-weight="700" letter-spacing="0.6">
+    3B. SHARED UI PRIMITIVES &amp; CUSTOM HOOKS (src/shared/)
+  </text>
+  <rect x="632" y="516" width="250" height="66" rx="8" fill="#0f172a" stroke="#34d399" stroke-opacity="0.35"/>
+  <text x="757" y="540" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="600">Reusable UI Components</text>
+  <text x="757" y="560" text-anchor="middle" fill="#94a3b8" font-size="10.5">AsyncStateView · Card · MetricCard</text>
+  <text x="757" y="575" text-anchor="middle" fill="#94a3b8" font-size="10">StatusBadge · Modal</text>
+
+  <rect x="898" y="516" width="250" height="66" rx="8" fill="#0f172a" stroke="#34d399" stroke-opacity="0.35"/>
+  <text x="1023" y="540" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="600">Reusable Custom Hooks &amp; Utils</text>
+  <text x="1023" y="560" text-anchor="middle" fill="#94a3b8" font-size="10.5">useDebounce · useLocalStorage</text>
+  <text x="1023" y="575" text-anchor="middle" fill="#94a3b8" font-size="10">useAsyncRetry · useTemperatureUnit</text>
+
+  <!-- Layer 4: Data Access & Multimodal Climate Data Services -->
+  <rect x="30" y="624" width="1140" height="126" rx="12" fill="#17233c" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="52" y="650" fill="#38bdf8" font-size="13" font-weight="700" letter-spacing="0.8">
+    4. DATA ACCESS LAYER &amp; MULTIMODAL CLIMATE REST SERVICE (src/services/)
+  </text>
+
+  <rect x="52" y="664" width="320" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="212" y="688" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="600">apiClient.ts (Simulated REST Client)</text>
+  <text x="212" y="707" text-anchor="middle" fill="#94a3b8" font-size="10.5">GET / POST / PATCH / DELETE · Configurable Latency</text>
+  <text x="212" y="722" text-anchor="middle" fill="#fbbf24" font-size="10">HTTP 503 Fault Injection for Error Recovery Testing</text>
+
+  <rect x="394" y="664" width="754" height="68" rx="8" fill="#0f172a" stroke="#6366f1" stroke-opacity="0.45"/>
+  <text x="771" y="686" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="600">
+    Multimodal Climate Dataset &amp; Neural Inference Generator (climateDataset.ts)
+  </text>
+  <text x="771" y="707" text-anchor="middle" fill="#94a3b8" font-size="11">
+    [MODIS / Sentinel-3 Satellite]  +  [ECMWF ERA5 0.25°]  +  [Kazhydromet / WMO Stations]  +  [CO₂ / CH₄ TROPOMI]  +  [NOAA OISST / ENSO]
+  </text>
+  <text x="771" y="723" text-anchor="middle" fill="#38bdf8" font-size="10.5">
+    CMIP6 Scenarios (SSP1-2.6 · SSP2-4.5 · SSP5-8.5) · Cross-Modal Attention Weights · 2015–2050 Uncertainty Envelopes
+  </text>
+
+  <!-- Vertical flow arrows -->
+  <line x1="330" y1="198" x2="330" y2="216" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="714" y1="198" x2="714" y2="216" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <line x1="330" y1="450" x2="330" y2="474" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowPurple)" marker-start="url(#arrowPurple)"/>
+  <line x1="890" y1="450" x2="890" y2="474" stroke="#34d399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+  <line x1="212" y1="598" x2="212" y2="622" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)" marker-start="url(#arrowBlue)"/>
+  <line x1="771" y1="598" x2="771" y2="622" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+</svg>
